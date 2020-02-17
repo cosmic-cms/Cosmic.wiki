@@ -12,3 +12,6 @@
 
 ### Config MariaDB:
 `sudo mariadb`
+
+### Update again:
+`sudo apt update`
