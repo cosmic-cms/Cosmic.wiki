@@ -9,3 +9,6 @@ Install MariaDB
 
 Setup MariaDB
 `sudo mysql_secure_installation`
+
+Config MariaDB
+`sudo mariadb`
