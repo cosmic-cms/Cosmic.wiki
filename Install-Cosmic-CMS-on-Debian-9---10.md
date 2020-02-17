@@ -1,4 +1,8 @@
-### Update Debian
+Update Debian
 `sudo apt update`
-### Install NGINX on your server
+
+Install NGINX on your server
 `sudo apt install nginx`
+
+Install MariaDB
+`sudo apt install mariadb-server`
