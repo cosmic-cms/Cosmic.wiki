@@ -1,14 +1,14 @@
-Update Debian:
+### Update Debian:
 `sudo apt update`
 
-Install NGINX on your server:
+### Install NGINX on your server:
 `sudo apt install nginx`
 
-Install MariaDB:
+### Install MariaDB:
 `sudo apt install mariadb-server`
 
-Setup MariaDB:
+### Setup MariaDB:
 `sudo mysql_secure_installation`
 
-Config MariaDB:
+### Config MariaDB:
 `sudo mariadb`
