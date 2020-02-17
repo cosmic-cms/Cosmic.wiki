@@ -6,3 +6,6 @@ Install NGINX on your server
 
 Install MariaDB
 `sudo apt install mariadb-server`
+
+Setup MariaDB
+`sudo mysql_secure_installation`
